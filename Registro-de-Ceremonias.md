@@ -34,7 +34,8 @@
 ***
 
 
-``13/04:`` Revisión y definición del documento teórico
+### ``13/04:`` Revisión y definición del documento teórico
+
 Según lo planteado en la reunión anterior se elaboró el documento teórico sobre el proyecto. Se decidieron las primeras tareas y requerimientos por las cuales empezar el proyecto. Se creó la wiki en el repositorio además de un tablero Trello para mejor organización grupal.
 
 **Tareas asignadas:** Investigar y definir la "lógica de negocio" para la temática elegida. Traer propuestas de "templates" o estructuras de software similares al proyecto. El objetivo es analizar casos de éxito en la organización de contenido por categorías y paneles de administración para facilitar la definición/validación de la lógica de negocio
