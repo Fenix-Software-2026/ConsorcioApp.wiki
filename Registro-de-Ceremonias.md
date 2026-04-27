@@ -47,7 +47,52 @@ Según lo planteado en la reunión anterior se elaboró el documento teórico so
 ***
 
 
+### ``14/04:`` Redacción de lógica de negocio y ajustes en el documento modelo
 
+Se terminó de redactar la lógica de negocio, además de refinar el documento base de el proyecto. Se normalizaron fuentes, tamaños y demás elementos del mismo.
 
+**Tareas asignadas:** Ordenar el tablero trello y crear mas tarjetas según las necesidades del grupo.
+* _Responsabilidad de todo el equipo_
+* **Asistieron de manera sincrónica: Nahuel Santiago Cufre, Luis Gastón Alonso, Luis Gerardo Catalas, Veronica Cecilia Vargas y Iván Ignacio Moreno Rivero**
+* **De manera asincrónica:  Gisela Johana D'Andrea**
 
+***
+
+### ``16/04:`` Maquetado de Front y Back 
+
+Se realizaron las estructuras de front y back end. Asimismo se realizó consenso de las versiones a utilizar respecto a librerias.
+
+**Tareas asignadas:** Instalar los frameworks del front y back correspondientes. Confeccionar un readme introductorio al proyecto según las consignas tomando como base el documento modelo de el proyecto.
+* _Responsabilidad de todo el equipo_
+* **Asistieron de manera sincrónica: Nahuel Santiago Cufre, Luis Gastón Alonso, Luis Gerardo Catalas, Iván Ignacio Moreno Rivero, Gisela Johana D'Andrea**
+* **MODULO PROGR-WEB  **
+
+***
+
+### ``16/04:`` Elaboración de un template base para el proyecto
+
+Posterior a la instalación de librerias se comenzó la creación de un template, definición de el readme y creacion de backend con endpoint y conexión a MySQL.
+
+**Tareas asignadas:** Crear primeros componentes de front . Revisar y redactar documentación. Crear y conectar back-end.
+* _Responsabilidades: FRONT: CUFRE  - ALONSO , DOCUMENTACIÓN: D'ANDREA - CUFRE,  BACK: RIVERO - CATALAS
+* **Asistieron de manera sincrónica: Nahuel Santiago Cufre, Luis Gastón Alonso Luis Gerardo Catalas, Iván Ignacio Moreno Rivero, Gisela Johana D'Andrea**
+* **MODULO PROGR-WEB  **
+
+***
+
+### ``20/04:`` Revisión y Entrega de Evidencia de Progr-Web
+
+Verificación de tareas, correción de redacciones y envio de la evidencia correspondiente
+
+**Tareas asignadas:** Ninguna.
+* **Asistieron de manera sincrónica: Nahuel Santiago Cufre, Luis Gastón Alonso Luis Gerardo Catalas, Iván Ignacio Moreno Rivero, Gisela Johana D'Andrea**
+* **MODULO PROGR-WEB  **
+
+***
+
+### ``23/04:`` Puesta en común y ajustes finales de documentación
+
+Se trabajó en conjunto de manera asincronica el documento final para su posterior envio el día  Sábado 25/04. 
+
+**Tareas asignadas:** Convertir documento a formato PDF para su entrega. Corregir posibles redacciones. Comparar contenidos en base a la bibliografía proporcionada para la evidencia.  
 
