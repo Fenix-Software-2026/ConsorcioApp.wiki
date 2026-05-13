@@ -15,7 +15,7 @@ Enlace al tablero donde se organiza la planificación, tareas y seguimiento del 
 
 A continuación se listan las evidencias presentadas hasta el momento:
 
-- 📁 **Evidencia 1:** Documento inicial del proyecto  
+- 📁 **Evidencia - Sprint 1:** Documento base del proyecto  
   - 🔗 [EVIDENCIAS](https://drive.google.com/drive/folders/1z0halw6culIQLUWd2aqEO0LOXNJKcEB4?usp=sharing)
 
 ---
