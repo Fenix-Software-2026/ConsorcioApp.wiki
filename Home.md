@@ -17,7 +17,7 @@ Para mantener el flujo de trabajo organizado, la documentación se divide en las
 
 ### 1. 🎯 Objetivos y Alcance
 * **[📋 Requisitos](./Requisitos):** Definición del problema, solución propuesta y Requisitos Funcionales (RF) y No Funcionales (RNF) refinados y priorizados bajo metodología MoSCoW.
-* **[📖 Historias de Usuario](./Historias-de-Usuario):** 12 HU completas con sus respectivos criterios de aceptación.
+* **[📖 Historias de Usuario](./Historias-de-Usuario):** 10 HU completas con sus respectivos criterios de aceptación.
 * **[📊 Backlog](./Backlog):** Lista completa y detallada de tareas del proyecto.
 
 ### 2. 👥 Gestión y Metodología Scrum
