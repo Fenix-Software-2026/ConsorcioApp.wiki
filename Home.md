@@ -34,7 +34,7 @@ Para mantener el flujo de trabajo organizado, la documentación se divide en las
 
 ## 📈 Accesos Rápidos del Proyecto
 
-* 💻 **Repositorio Principal:** [GitHub - ConsorcioApp](https://github.com/Fenix-Software-2026/consorcio-app)
+* 💻 **Repositorio Principal:** [GitHub - ConsorcioApp](https://github.com/Fenix-Software-2026/ConsorcioApp)
 * 📑 **README del Proyecto:** [Ver README](https://github.com/Fenix-Software-2026/consorcio-app#readme)
 * 📋 **Tablero de Trabajo:** [GitHub Projects (Kanban)](https://github.com/orgs/Fenix-Software-2026/projects/1)
 * ⚡ **Seguimiento:** [Ver Issues](https://github.com/Fenix-Software-2026/consorcio-app/issues)
