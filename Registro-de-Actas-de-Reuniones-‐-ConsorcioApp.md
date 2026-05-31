@@ -1,4 +1,6 @@
-# Calendario de Reuniones Grupales
+# 📝 Registro de Actas de Reuniones - ConsorcioApp
+
+Este espacio recopila el historial de reuniones formales del equipo de trabajo, detallando los objetivos de cada sesión, los acuerdos alcanzados, el control de asistencia y las asignaciones de tareas.
 
 ### ``25/03``: Conformación del grupo de trabajo y recopilación de datos relevantes de cada participante. Creación y posterior configuración de la organización en GitHub.
 
