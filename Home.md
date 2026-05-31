@@ -22,7 +22,7 @@ Para mantener el flujo de trabajo organizado, la documentación se divide en las
 
 ### 2. 👥 Gestión y Metodología Scrum
 * **[🔄 Scrum Ceremonias](./Scrum-Ceremonias):** Planificación, registro y dinámicas de las sesiones de Planning, Daily Scrum, Review y Retrospective.
-* **[📝 Actas de Reuniones](./Actas-Reuniones):** Registro cronológico de las sesiones de equipo, acuerdos clave, decisiones estratégicas y asignación de responsables.
+* **[📝 Actas de Reuniones](./Historias-de-Usuario):** Registro cronológico de las sesiones de equipo, acuerdos clave, decisiones estratégicas y asignación de responsables.
 
 ### 3. 🛠️ Documentación Técnica
 * **Arquitectura:** Diagramas de flujo y modelos de base de datos (SQLite/MySQL).
