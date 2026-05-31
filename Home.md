@@ -28,7 +28,7 @@ Para mantener el flujo de trabajo organizado, la documentación se divide en las
 * **Arquitectura:** Diagramas de flujo y modelos de base de datos (SQLite/MySQL).
 * **Stack:** Detalles sobre la implementación y desarrollo con Django y Angular.
 * **Guía de Estilo:** Convenciones de código y estándares del repositorio.
-* **[🔗 Enlaces y Documentos](./Enlaces-Documentos):** Acceso a PDFs externos (PMI, ABP, Póster).
+
 
 ---
 
@@ -38,3 +38,4 @@ Para mantener el flujo de trabajo organizado, la documentación se divide en las
 * 📑 **README del Proyecto:** [Ver README](https://github.com/Fenix-Software-2026/consorcio-app#readme)
 * 📋 **Tablero de Trabajo:** [GitHub Projects (Kanban)](https://github.com/orgs/Fenix-Software-2026/projects/1)
 * ⚡ **Seguimiento:** [Ver Issues](https://github.com/Fenix-Software-2026/consorcio-app/issues)
+* 🎓 **ABP:**[Proyecto ABP](https://docs.google.com/document/d/1R_iEzSv764VkmayZRaqfGdAwCyCJNb2B/edit)
