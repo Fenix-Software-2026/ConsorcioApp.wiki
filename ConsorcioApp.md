@@ -12,7 +12,6 @@ El sistema surge como solución a la desorganización de canales informales como
 |----------------|-----|
 | Moreno Rivero Ivan Ignacio | Full Stack Developer |
 | Nahuel Santiago Cufre | Full Stack Developer |
-| Gisela Johana D'Andrea | Full Stack Developer |
 | Luis Gastón Alonso | Full Stack Developer |
 | Luis Gerardo Catalas | Full Stack Developer |
 | Verónica Cecilia Vargas | Full Stack Developer |
