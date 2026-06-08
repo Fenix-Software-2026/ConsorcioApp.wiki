@@ -40,3 +40,4 @@ Para mantener el flujo de trabajo organizado, la documentación se divide en las
 * ⚡ **Seguimiento:** [Ver Issues](https://github.com/Fenix-Software-2026/consorcio-app/issues)
 * 🎓 **ABP:**[Proyecto ABP](https://docs.google.com/document/d/1R_iEzSv764VkmayZRaqfGdAwCyCJNb2B/edit)
 * 📜 **Póster Defensa:** [Póster](https://canva.link/enxi8qi09jzom4m)
+* 📑 **Dcoumentación de API:** [API](https://docs.google.com/document/d/1Up2Yb4T3JpKnwn7-SugV1WHFQbpMKZ9Yz_QwkJRv6Ts/edit?usp=sharing)
